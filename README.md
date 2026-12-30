@@ -7,7 +7,7 @@ Solo-developed a full game on [Roblox](https://www.roblox.com/games/119239269226
 
 - 🏝️ My stack
   - Luau, Java
-  - Roblox Studio, Git, Rojo, VSCode
+  - Git, Rojo
 
 - ⚙️ Systems that i already worked with: `Knit`, `ProfileStore`, `Replica`, `Rojo`, `RbxUtil`...
 - 🗨️ I prefer working on _backend_.
